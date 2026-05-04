@@ -2,7 +2,7 @@
 
 ## Md Muntasir Hossain
 
-**Research Assistant · Lamar University CDAC**  
+**Research Assistant · Lamar University Center for Data, AI and Cybersecurity (CDAC)**  
 🛰️ Starlink LEO satellite performance · Maritime cybersecurity · Predictive ML
 
 ---
@@ -21,7 +21,7 @@
 |--------|-------|
 | **AWS AI Pitch Competition** | 2nd Place |
 | **IEEE Conference Papers** | 2 publications |
-| **Empirical Dataset** | 1,000 rows |
+| **Empirical Dataset** | US-Gulf Coast Maritime |
 | **Federal Funding** | U.S. Department of Energy |
 
 ### Awards & Recognition
@@ -30,7 +30,7 @@
 SatLink AI — B2B SaaS concept for port authorities and maritime operators, Gulf Coast market framing, tiered pricing model, drone LiDAR site survey add-on.
 
 💰 **Research Funding**  
-Funded by a **U.S. Department of Energy grant** and a **Lamar University CAPM project grant**. Supervised by Dr. Xingya Liu. Committee: Dr. Tauhidul Alam, Dr. Bo Sun.
+Funded by a **U.S. Department of Energy grant** and a **Lamar University CAPM project grant**. Supervised by Dr. Xingya Liu, Dr. Helen H. Lou, Dr. Ruhai Wang.
 
 ---
 
@@ -91,27 +91,9 @@ A local, pure-Python analytics dashboard for Claude Code. Reads JSONL session fi
 
 ---
 
-## 📫 Reach Me
-
-- 🔗 [LinkedIn](https://linkedin.com/in/muntasir-hossain)
-- 📧 [mhossain6@lamar.edu](mailto:mhossain6@lamar.edu)
-- 🏛️ [Lamar University](https://lamar.edu)
-- 🔬 [Center for Data Analytics and Cybersecurity (CDAC)](https://cdac.lamar.edu)
-
----
-
-## 👨‍🏫 Teaching
-
-**Teaching Assistant** at Lamar University (2024–2026)
-- Computer Networks
-- Multimedia Processing
-- Computer Architecture
-
----
-
 ## 📚 Background
 
-**M.S. in Computer Science** — Lamar University, Beaumont, TX (2024–2026, in progress)  
+**M.S. in Computer Science** — Lamar University, Beaumont, TX (2024–2026)  
 **B.Sc. in Computer Science and Engineering** — AIUB Bangladesh (2017–2021)
 
 ### Research Interests
@@ -119,5 +101,10 @@ Satellite networks · Maritime connectivity · Network security · ICS/OT cybers
 
 ---
 
-**Lamar University · Beaumont, TX · 2026**  
-M.S. CS thesis in progress — graduation target 2026
+## 📫 Reach Me
+
+- 🔗 [LinkedIn](https://linkedin.com/in/muntasir-hossain)
+- 📧 [mhossain6@lamar.edu](mailto:mhossain6@lamar.edu)
+- 🏛️ [Lamar University](https://lamar.edu)
+- 🔬 [Center for Data Analytics and Cybersecurity (CDAC)](https://cdac.lamar.edu)
+- 🔗 [Website](https://muhit1204.github.io/)
